@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/week_04_assignment.dir/main.cpp.o CMakeFiles/week_04_assignment.dir/src/guest_list.cpp.o CMakeFiles/week_04_assignment.dir/src/name.cpp.o -o week_04_assignment 

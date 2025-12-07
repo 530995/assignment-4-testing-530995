@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/tests_name.dir/tests_name.cpp.o CMakeFiles/tests_name.dir/__/src/name.cpp.o -o tests_name  ../lib/libgtest_main.a ../lib/libgmock.a ../lib/libgtest.a 

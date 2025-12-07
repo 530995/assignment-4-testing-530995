@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/tests_reducer.dir/tests_reducer.cpp.o -o tests_reducer  ../lib/libgtest_main.a ../lib/libgmock.a ../lib/libgtest.a 

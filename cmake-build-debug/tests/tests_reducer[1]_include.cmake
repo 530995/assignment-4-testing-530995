@@ -1,0 +1,5 @@
+if(EXISTS "/mnt/c/Users/loren/Downloads/assignment-4-testing-530995-main/assignment-4-testing-530995-main/cmake-build-debug/tests/tests_reducer[1]_tests.cmake")
+  include("/mnt/c/Users/loren/Downloads/assignment-4-testing-530995-main/assignment-4-testing-530995-main/cmake-build-debug/tests/tests_reducer[1]_tests.cmake")
+else()
+  add_test(tests_reducer_NOT_BUILT tests_reducer_NOT_BUILT)
+endif()
