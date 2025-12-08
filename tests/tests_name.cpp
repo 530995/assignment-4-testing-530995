@@ -5,10 +5,24 @@
 
 using ::testing::StrEq;
 
-TEST(name, ctor_parsing_1){
+TEST(name, first_names){
     party::name name{"Alice Eve Backer"};
 
     ASSERT_EQ(2, name.first_names().size()) << "There should be two first names";
+}
+
+TEST(name, last_names)
+{
+    party::name name{"Alice Eve Backer"};
+
+    ASSERT_EQ(1, name.last_name().size()) << "There should be one last name";
+}
+
+TEST(name, names)
+{
+    party::name name{"Alice Backer"};
+
+    ASSERT_EQ(name, name.full_name());
 }
 
 TEST(name, initials_multiple_first_names)
